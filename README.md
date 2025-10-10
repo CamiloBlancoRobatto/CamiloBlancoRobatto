@@ -14,7 +14,7 @@
 </p>
 
 - 🔭 **Actualmente estoy trabajando en:** ¡Un proyecto personal con Python y Django! - 🌱 **Estoy aprendiendo:** Docker y conceptos de CI/CD para optimizar despliegues. - 👯 **Busco colaborar en:** Proyectos de código abierto relacionados con automatización o desarrollo backend.
-- 📫 **Cómo contactarme:** [camilo.blanco.r@email.com](mailto:CamiloBlancoRobatto@email.com) - 😄  ---
+- 📫 **Cómo contactarme:** [CamiloBlancoRobatto@gmail.com](mailto:CamiloBlancoRobatto@email.com) - 😄  ---
 
 ## 🚀 Mi Stack Tecnológico
 
